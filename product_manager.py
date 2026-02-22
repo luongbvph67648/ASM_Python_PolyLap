@@ -64,6 +64,7 @@ def search_product_by_name(products):
         print("Không có sản phẩm nào khớp!")
 
 # 7. Hiển thị tất cả
+
 def display_all_products(products):
     if not products:
         print("Kho hàng trống.")

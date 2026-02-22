@@ -12,3 +12,17 @@ def load_data():
 def save_data(products):
     with open("products.json", "w", encoding="utf-8") as f:
         json.dump(products, f, ensure_ascii=False, indent=4)
+
+
+def add_product(products):
+    ma = f"LT{len(products) + 1}"
+    ten = input("Nhập tên laptop: ")
+    hang = input("Nhập thương hiệu: ")
+    gia = int(input("Nhập giá: "))
+    so_luong = int(input("Nhập số lượng tồn: "))
+    
+    sp = {"id": ma, "name": ten, "brand": hang, "price": gia, "quantity": so_luong}
+    products.append(sp)
+    save_data(products)
+    print("Thêm thành công")
+    return products

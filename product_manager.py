@@ -56,3 +56,17 @@ def search_product_by_name(products):
             found = True
     if not found:
         print("Không có sản phẩm nào khớp!")
+
+
+def update_product(products):
+    ma = input("Nhập mã sản phẩm cần sửa: ")
+    for sp in products:
+        if sp['id'] == ma:
+            sp['name'] = input("Tên mới: ")
+            sp['brand'] = input("Thương hiệu mới: ")
+            sp['price'] = int(input("Giá mới: "))
+            sp['quantity'] = int(input("Số lượng mới: "))
+            save_data(products)
+            print("Cập nhật xong!")
+            return
+    print("Không tìm thấy mã này!")

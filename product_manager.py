@@ -34,3 +34,14 @@ def display_all_products(products):
         return
     for sp in products:
         print(f"[{sp['id']}] {sp['name']} | Hãng: {sp['brand']} | Giá: {sp['price']} | Kho: {sp['quantity']}")
+
+
+def delete_product(products):
+    ma = input("Nhập mã cần xóa: ")
+    for sp in products:
+        if sp['id'] == ma:
+            products.remove(sp)
+            save_data(products)
+            print("Đã xóa!")
+            return
+    print("Không tìm thấy!")

@@ -7,7 +7,7 @@ def main():
     while True:
         print("\n=-=-=-==HỆ THỐNG QUẢN LÝ POLY LAPTOP==-=-=-=")
         print("CHÀO MỪNG ĐẾN VỚI LƯỢNG TORO")
-        print("1. Xem danh sách")
+        print("1. Mời xem danh sách")
         print("2. Thêm sản phẩm")
         print("3. Cập nhật sản phẩm")
         print("4. Xóa sản phẩm")

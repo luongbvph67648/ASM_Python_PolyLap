@@ -26,3 +26,11 @@ def add_product(products):
     save_data(products)
     print("Thêm thành công")
     return products
+
+
+def display_all_products(products):
+    if not products:
+        print("Kho hàng trống.")
+        return
+    for sp in products:
+        print(f"[{sp['id']}] {sp['name']} | Hãng: {sp['brand']} | Giá: {sp['price']} | Kho: {sp['quantity']}")

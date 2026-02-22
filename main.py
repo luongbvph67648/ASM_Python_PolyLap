@@ -5,7 +5,7 @@ def main():
     products = pm.load_data()
     
     while True:
-        print("\nHỆ THỐNG QUẢN LÝ POLY LAPTOP")
+        print("\n=-=-=-HỆ THỐNG QUẢN LÝ POLY LAPTOP-=-=-=")
         print("1. Xem danh sách")
         print("2. Thêm sản phẩm")
         print("3. Cập nhật sản phẩm")

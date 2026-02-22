@@ -45,3 +45,14 @@ def delete_product(products):
             print("Đã xóa!")
             return
     print("Không tìm thấy!")
+
+
+def search_product_by_name(products):
+    tu_khoa = input("Nhập tên cần tìm: ").lower()
+    found = False
+    for sp in products:
+        if tu_khoa in sp['name'].lower():
+            print(f"Tìm thấy: {sp['id']} - {sp['name']} - {sp['price']}đ")
+            found = True
+    if not found:
+        print("Không có sản phẩm nào khớp!")
